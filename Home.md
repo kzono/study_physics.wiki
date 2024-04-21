@@ -11,7 +11,7 @@
 オイラー・ラグランジュ方程式！
 
 # 電磁気学
-
+- [筑波大学オープンコースウェア　電磁気学](https://ocw.tsukuba.ac.jp/course/physics/electromagnetism/)
 # 量子力学
  - [よびのり匠さんの量子力学入門](https://www.youtube.com/playlist?list=PLDJfzGjtVLHlY9nsj_zhgWhyOHnitF4xK)
  - [大関真之先生の「量子力学B」](https://www.youtube.com/watch?v=08Aly7Nbr2o&list=PLsBJ3psEqyr_jouHXwtQDed-DpD-aJ7TA&index=1)
@@ -28,3 +28,9 @@ Youtube で発見した動画。
 - [大関真之先生の「統計物理学【2020年度・立教大学集中講義】」](https://www.youtube.com/playlist?list=PLsBJ3psEqyr92wslEzCTe9lvVLPT8PBrk)
 - [大関真之先生の「情報科学としての数理情報学」](https://www.youtube.com/playlist?list=PLsBJ3psEqyr8Vo4Ez-xVKkesc8ba9ezu_)
 
+# 大学のオープンコース
+
+- [東京大学](https://ocw.u-tokyo.ac.jp/)
+- [京都大学](https://ocw.kyoto-u.ac.jp/)
+- [東北大学](https://mooc.tohoku.ac.jp/)
+- [東京工業大学](http://www.ocw.titech.ac.jp/)

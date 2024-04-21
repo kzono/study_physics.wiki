@@ -3,10 +3,24 @@
 
 # 力学
 
+古典的なニュートン力学
+
+## 古典力学
+
+## 解析力学
+オイラー・ラグランジュ方程式！
+
 # 電磁気学
 
 # 量子力学
 
 # 熱力学
 
+- [よびのり匠さんの「熱力学入門」](https://www.youtube.com/playlist?list=PLDJfzGjtVLHmZ58sJM_NfuwYN9_DDs1XO)
 # 統計力学
+
+Youtube で発見した動画。
+- [菊池誠先生の統計力学１](https://www.youtube.com/playlist?list=PL3hi7UhZBlY7SUtCHIknMfF4nblPVIYl1)
+- [大関真之先生の「統計物理学【2020年度・立教大学集中講義】」](https://www.youtube.com/playlist?list=PLsBJ3psEqyr92wslEzCTe9lvVLPT8PBrk)
+- [大関真之先生の「情報科学としての数理情報学」](https://www.youtube.com/playlist?list=PLsBJ3psEqyr8Vo4Ez-xVKkesc8ba9ezu_)
+

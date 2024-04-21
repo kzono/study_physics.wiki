@@ -13,7 +13,7 @@
 # 電磁気学
 
 # 量子力学
-
+ - [よびのり匠さんの量子力学入門](https://www.youtube.com/playlist?list=PLDJfzGjtVLHlY9nsj_zhgWhyOHnitF4xK)
 # 熱力学
 
 - [よびのり匠さんの「熱力学入門」](https://www.youtube.com/playlist?list=PLDJfzGjtVLHmZ58sJM_NfuwYN9_DDs1XO)

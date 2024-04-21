@@ -14,6 +14,8 @@
 
 # 量子力学
  - [よびのり匠さんの量子力学入門](https://www.youtube.com/playlist?list=PLDJfzGjtVLHlY9nsj_zhgWhyOHnitF4xK)
+ - [大関真之先生の「量子力学B」](https://www.youtube.com/watch?v=08Aly7Nbr2o&list=PLsBJ3psEqyr_jouHXwtQDed-DpD-aJ7TA&index=1)
+
 # 熱力学
 
 - [よびのり匠さんの「熱力学入門」](https://www.youtube.com/playlist?list=PLDJfzGjtVLHmZ58sJM_NfuwYN9_DDs1XO)

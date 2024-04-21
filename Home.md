@@ -34,3 +34,4 @@ Youtube で発見した動画。
 - [京都大学](https://ocw.kyoto-u.ac.jp/)
 - [東北大学](https://mooc.tohoku.ac.jp/)
 - [東京工業大学](http://www.ocw.titech.ac.jp/)
+- [北海道大学](https://ocw.hokudai.ac.jp/)
